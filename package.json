@@ -1,6 +1,6 @@
 {
   "name": "@pathly/cdktf",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "CDK for Terraform (CDKTF) TypeScript constructs for the Pathly provider (pathlyhq/pathly).",
   "license": "Apache-2.0",
   "type": "module",
